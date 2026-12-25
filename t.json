@@ -1,0 +1,15 @@
+{
+  "sites": [
+    {"name": "金鹰资源", "type": 1, "url": "http://jinyingzy.com/provide/vod"},
+    {"name": "ZITV资源", "type": 1, "url": "http://www.zitv.cc/api.php/provide/vod/"},
+    {"name": "光速资源", "type": 1, "url": "https://api.guangsuapi.com/api.php/provide/vod/"},
+    {"name": "红牛资源", "type": 1, "url": "https://www.hongniuzy2.com/api.php/provide/vod/"}
+  ],
+  "lives": [
+    {"name": "央视卫视直播", "type": 0, "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"},
+    {"name": "备用直播", "type": 0, "url": "http://193.123.86.190:14888/TV/iptv.php"}
+  ],
+  "parses": [
+    {"name": "默认解析", "type": 0, "url": "https://jx.m3u8.tv/jiexi/?url="}
+  ]
+}
