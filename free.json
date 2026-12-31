@@ -1,0 +1,19 @@
+{
+  "sites": [
+    {"name": "光速(主力·伦理4600+)", "type": 1, "url": "https://api.guangsuapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "金鹰(主力·伦理4600+)", "type": 1, "url": "https://jyzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "红牛(主力·伦理4500+)", "type": 1, "url": "https://www.hongniuzy2.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "天涯(主力·伦理780+)", "type": 1, "url": "http://tyyszy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "百度(主力·伦理560+)", "type": 1, "url": "https://api.apibdzy.com/api.php/provide/vod", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "非凡(伦理片1900+)", "type": 1, "url": "http://ffzy.tv/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "闪电(日韩西方伦理近2000)", "type": 1, "url": "http://sdzyapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1},
+    {"name": "无尽(日韩西方伦理近2000)", "type": 1, "url": "https://api.wujinapi.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 1, "filterable": 1}
+  ],
+  "lives": [
+    {"name": "央视卫视直播", "type": 0, "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u"},
+    {"name": "备用直播", "type": 0, "url": "https://live.zbds.top/tv/iptv4.m3u"}
+  ],
+  "parses": [
+    {"name": "默认解析", "type": 0, "url": "https://jx.m3u8.tv/jiexi/?url="}
+  ]
+}
